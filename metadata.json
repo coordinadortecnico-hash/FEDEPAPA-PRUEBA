@@ -1,0 +1,9 @@
+{
+  "name": "FEDEPAPA360",
+  "description": "Aplicación oficial para agricultores de papa con beneficios, noticias y herramientas IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
